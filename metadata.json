@@ -1,0 +1,6 @@
+{
+  "name": "Kora Developments",
+  "description": "Structured off-plan residential real estate developments and diaspora investment platform across Lagos and Abuja.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
